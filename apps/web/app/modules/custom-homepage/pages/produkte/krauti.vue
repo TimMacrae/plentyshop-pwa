@@ -111,11 +111,12 @@ const infoBoxItems = [
       'Krauti ist ein echtes Zuhause-Kind. Der Likör entsteht komplett in Deutschland, und viele der enthaltenen Kräuter stammen aus regionalem Anbau. Auch der Alkohol basiert auf Weizen aus deutschem Ursprung. Vom Ansetzen über die Reifung bis zur Abfüllung passiert alles hierzulande – präzise, sauber und mit Liebe zum Detail.',
   },
   {
-    image: 'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/30_euro_Icon_Kopie_2.png',
-    imageAlt: 'Ab 30 € free',
+    image:
+      'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Krauti_Homepage_Versandt_Logos_Kopie.png',
+    imageAlt: 'Ab 50 € versandkostenfrei',
     title: 'Versandkostenfrei',
     description:
-      'Ab 30 Euro schicken wir Krauti kostenlos zu euch nach Hause. Das klappt easy schon ab vier Flaschen – oder ihr macht eine kleine Sammelbestellung mit Freundinnen und Freunden. So oder so: Krauti kommt sicher an. Prost!',
+      'Ab 50 Euro schicken wir Krauti kostenlos zu euch nach Hause. Am einfachsten macht ihr eine kleine Sammelbestellung mit Freundinnen und Freunden. So oder so: Krauti kommt sicher an. Prost!',
   },
 ];
 </script>

@@ -10,10 +10,10 @@
     <section>
       <h2>Versandkosten</h2>
       <p>
-        Für Bestellungen mit einem Warenwert unter 30,00 € berechnen wir eine Versandkostenpauschale von 4,90 €
+        Für Bestellungen mit einem Warenwert unter 50,00 € berechnen wir eine Versandkostenpauschale von 5,90 €
         inklusive gesetzlicher Umsatzsteuer.
       </p>
-      <p>Ab einem Warenwert von 30,00 € liefern wir innerhalb Deutschlands versandkostenfrei.</p>
+      <p>Ab einem Warenwert von 50,00 € liefern wir innerhalb Deutschlands versandkostenfrei.</p>
       <p>
         Die jeweils anfallenden Versandkosten werden im Warenkorb und vor Abschluss der Bestellung nochmals angezeigt.
       </p>

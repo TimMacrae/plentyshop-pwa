@@ -20,7 +20,7 @@
 import type { CustomUSPProps } from './types';
 const props = defineProps<CustomUSPProps>();
 
-const uspItemsComputed = ['100% natürliche Zutaten', 'Regional hergestellt', 'Versandkostenfrei ab 30 €'];
+const uspItemsComputed = ['100% natürliche Zutaten', 'Regional hergestellt', 'Versandkostenfrei ab 50 €'];
 const wrapperStyle = computed(() => {
   const styles: Record<string, string> = {};
   styles.color = props.textColor || '#FFFFFF';

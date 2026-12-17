@@ -360,11 +360,14 @@ const bannerCampaigns: Record<string, BannerCampaign[]> = {
     {
       id: 'fallback-spliti',
       image: {
-        mobile: 'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Banner_Korn_mobile.png',
-        tablet: 'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Banner_Korn_web.png',
-        desktop: 'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Banner_Korn_web.png',
+        mobile:
+          'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/73535625-4261-424C-84FE-2E635DD78281.png',
+        tablet:
+          'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Kornfetti-Flasche-Homepage.jpg',
+        desktop:
+          'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Kornfetti-Flasche-Homepage.jpg',
         wideScreen:
-          'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Banner_Korn_web.png',
+          'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Kornfetti-Flasche-Homepage.jpg',
         alt: 'Korn Flasche',
         brightness: 1,
       },

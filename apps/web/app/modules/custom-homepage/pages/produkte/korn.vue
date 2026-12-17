@@ -122,11 +122,12 @@ const infoBoxItems = [
       'Kornfetti Korn ist zu 100 Prozent ein Kind der Heimat. Der Weizen kommt komplett aus deutschem Anbau, die Verarbeitung, das Brennen und die Abfüllung passieren ebenfalls hierzulande. Kurze Wege, volle Transparenz und Qualität, die man nicht erklären muss – man schmeckt sie.',
   },
   {
-    image: 'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/ab-30-euro-korn.png',
-    imageAlt: 'Ab 30 € free',
+    image:
+      'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Korn_Homepage_Versandt_Logos.png',
+    imageAlt: 'Ab 50 € versandkostenfrei',
     title: 'Versandkostenfrei',
     description:
-      'Ab 30 Euro landet Kornfetti kostenlos bei euch zu Hause. Vier Flaschen reichen schon – oder ihr bestellt direkt als Clique und teilt euch die Freude. In jedem Fall: Korn kommt. Prost!',
+      'Ab 50 Euro landet Kornfetti kostenlos bei euch zu Hause. Am besten bestellt ihr direkt als Clique und teilt euch die Freude. In jedem Fall: Korn kommt. Prost!',
   },
 ];
 </script>

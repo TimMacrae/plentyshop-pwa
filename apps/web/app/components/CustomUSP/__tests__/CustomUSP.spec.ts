@@ -12,7 +12,7 @@ describe('CustomUSP', () => {
     expect(wrapper.find('[data-testid="custom-usp"]').exists()).toBe(true);
     expect(wrapper.text()).toContain('100% natürliche Zutaten');
     expect(wrapper.text()).toContain('Regional hergestellt');
-    expect(wrapper.text()).toContain('Versandkostenfrei ab 30 €');
+    expect(wrapper.text()).toContain('Versandkostenfrei ab 50 €');
   });
 
   it('should fall back to a black background and white text when no colors are given', () => {

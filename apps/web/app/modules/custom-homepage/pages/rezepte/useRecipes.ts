@@ -1,6 +1,32 @@
 export const useRecipes = () => {
   const recipes = [
     {
+      id: 19,
+      title: 'Corni Christmas Cookie',
+      subTitle: 'Hafermilch, Spekulatius, Zimt',
+      link: '/rezepte/19',
+      zutaten:
+        '5 cl Corni<br>8 cl Hafermilch<br>1 cl Spekulatiussirup<br>1 Prise Zimt<br>Eiswürfel<br>2 Spekulatiuskekse<br>Vegane Schlagsahne<br>1 Zimtstange',
+      zubereitung:
+        '1. Einen Spekulatiuskeks fein zerbröseln. Den Glasrand mit etwas Sirup befeuchten und in die Kekskrümel tauchen<br><br>2. Corni, Hafermilch, Spekulatiussirup und Zimt zusammen mit Eiswürfeln in einen Cocktailshaker geben<br><br>3. Alles für ca. 15 Sekunden kräftig shaken und anschließend in das vorbereitete Cocktailglas abseihen<br><br>4. Mit einem Häubchen Schlagsahne, einem Spekulatiuskeks, einer Zimtstange und etwas Zimt garnieren<br><br>Merry Cornimas!',
+      dasBrauchstDu: 'Strainer, Shaker, Martini-Glas (oder ähnliches)',
+      image:
+        'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Neon-Corni-Cocktail_mit_Spekulatius-1.png',
+    },
+    {
+      id: 20,
+      title: 'Corni Xmas Martini',
+      subTitle: 'Espresso, Lebkuchen, Zimt',
+      link: '/rezepte/20',
+      zutaten:
+        '5 cl Corni<br>2 cl Kornfetti Korn<br>1 frisch gebrühter Espresso (ca. 3 cl)<br>1 cl Lebkuchensirup<br>1 Prise Zimt<br>Eiswürfel<br>3 Kaffeebohnen<br>1 Lebkuchen als Garnitur',
+      zubereitung:
+        '1. Den Espresso frisch zubereiten und kurz abkühlen lassen<br><br>2. Corni, Kornfetti Korn, Espresso und Lebkuchensirup zusammen mit Eiswürfeln in einen Cocktailshaker geben<br><br>3. Alles für ca. 15–20 Sekunden kräftig shaken, damit eine schöne Schaumkrone entsteht<br><br>4. Den Drink in ein vorgekühltes Martiniglas abseihen<br><br>5. Mit einer Prise Zimt, drei Kaffeebohnen und einem Lebkuchen am Glasrand garnieren<br><br>Merry Christmas & Espresso yourself!',
+      dasBrauchstDu: 'Strainer, Shaker, Martini-Glas (oder ähnliches)',
+      image:
+        'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Neon-Espresso-Martini_mit_Lebkuchengarnitur-2.png',
+    },
+    {
       id: 1,
       title: 'Kornfetti Mule',
       subTitle: 'Limette, Gurke, Ginger Beer',

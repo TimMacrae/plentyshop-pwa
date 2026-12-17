@@ -165,11 +165,12 @@ const infoBoxItems = [
       'Unser Himbeer-Limetten Likör wird mit Liebe und Sorgfalt in Deutschland hergestellt. Die meisten Zutaten werden regional erzeugt. Zum Beispiel stammt der Weizen im Alkohol zu 100% aus deutschem Anbau. Herstellung, Abfüllung und Verpacken finden hierzulande statt.',
   },
   {
-    image: 'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/30_euro_Icon-Kopie.png',
-    imageAlt: 'Ab 30 € free',
+    image:
+      'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Himmi_Homepage_Versandt_Logos.png',
+    imageAlt: 'Ab 50 € versandkostenfrei',
     title: 'Versandkostenfrei',
     description:
-      'Bereits ab 30 EURO liefern wir versandkostenfrei zu euch. Das ist schon ab der vierten Flasche. Es lohnt sich auch, gemeinsam zu bestellen. 😉',
+      'Bereits ab 50 EURO liefern wir versandkostenfrei zu euch. Es lohnt sich auch, gemeinsam zu bestellen. 😉',
   },
 ];
 </script>

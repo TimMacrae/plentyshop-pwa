@@ -117,11 +117,12 @@ const infoBoxItems = [
       'Unser Maracuja-Vanille Likör entsteht komplett in Deutschland – mit viel Liebe, Sorgfalt und kurzen Wegen. Die Zutaten kommen aus der Region. Der Weizen im Alkohol? Zu 100 % aus deutschem Anbau. Produktion, Abfüllung und Verpackung finden hier im Land statt. Ehrlich, nachvollziehbar und ohne großen Klimabimbam.',
   },
   {
-    image: 'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/30_euro_Icon_Kopie.png',
-    imageAlt: 'Ab 30 € free',
+    image:
+      'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Spliti_Homepage_Versandt_Logos.png',
+    imageAlt: 'Ab 50 € versandkostenfrei',
     title: 'Versandkostenfrei',
     description:
-      'Ab 30 Euro liefern wir versandkostenfrei zu euch – das klappt schon ab der vierten Flasche. Und wenn ihr zusammen bestellt, wird’s noch entspannter. Prost darauf!',
+      'Ab 50 Euro liefern wir versandkostenfrei zu euch. Und wenn ihr zusammen bestellt, wird’s noch entspannter. Prost darauf!',
   },
 ];
 </script>

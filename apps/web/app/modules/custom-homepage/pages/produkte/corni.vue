@@ -116,11 +116,11 @@ const infoBoxItems = [
   },
   {
     image:
-      'https://cdn02.plentymarkets.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/corni_30_euro_Icon-Kopie.png',
-    imageAlt: 'Ab 30 € free',
+      'https://cdn02.plentyone.com/f4vqow9g5sio/frontend/Image_Startseite/NEW2025/Corni_Homepage_Versandt_Logos.png',
+    imageAlt: 'Ab 50 € versandkostenfrei',
     title: 'Versandkostenfrei',
     description:
-      'Ab einem Bestellwert von 30 Euro übernehmen wir die Versandkosten. Perfekt, um direkt ein paar Flaschen mehr einzupacken oder zusammen mit Freundinnen und Freunden zu bestellen.',
+      'Ab einem Bestellwert von 50 Euro übernehmen wir die Versandkosten. Perfekt, um direkt ein paar Flaschen mehr einzupacken oder zusammen mit Freundinnen und Freunden zu bestellen.',
   },
 ];
 </script>

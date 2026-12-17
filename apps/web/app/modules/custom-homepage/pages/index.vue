@@ -29,60 +29,58 @@
       </div>
     </div>
 
-    <!-- Products Section -->
+    <!-- Shop: 0,7 l -->
     <div v-if="products82.length" class="custom-product-section py-16 xs:py-16 md:py-32 xs:px-8 bg-black">
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-6">
         <ProductCard v-for="(product, index) in products82" :key="index" :product="product" />
       </div>
     </div>
 
-    <!-- Corni campaign section (hidden while the hero itself shows the Corni banner) -->
-    <div v-if="showCorniBanner && bannerCampaignCorni"><CustomHero :banner="bannerCampaignCorni" /></div>
-
-    <!-- Image text section -->
-    <div v-if="customImageTextBlock_himmiBombContent">
-      <CustomImageTextBlock :data="customImageTextBlock_himmiBombContent" />
+    <!-- Corni text + image -->
+    <div v-if="customImageTextBlock_corniBottleContent">
+      <CustomImageTextBlock :data="customImageTextBlock_corniBottleContent" />
     </div>
 
-    <!-- Image text section -->
-    <div v-if="customImageTextBlock_himmiBottleContent">
-      <CustomImageTextBlockReverse :data="customImageTextBlock_himmiBottleContent" />
-    </div>
-
-    <!-- Campaign section 2 -->
-    <div v-if="bannerCampaignTwo"><CustomHero :banner="bannerCampaignTwo" /></div>
-
-    <!-- Products Section -->
+    <!-- Shop: Minis (20 ml) -->
     <div v-if="products83.length" class="custom-product-section py-16 xs:py-16 md:py-32 xs:px-8 bg-black">
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-6">
         <ProductCard v-for="(product, index) in products83" :key="index" :product="product" />
       </div>
     </div>
 
-    <!-- Image text section -->
-    <div v-if="customImageTextBlock_corniBottleContent">
-      <CustomImageTextBlock :data="customImageTextBlock_corniBottleContent" />
+    <!-- Himmi Bomb text + image -->
+    <div v-if="customImageTextBlock_himmiBombContent">
+      <CustomImageTextBlock :data="customImageTextBlock_himmiBombContent" />
     </div>
 
-    <!-- Image text section -->
+    <!-- Himmi text + image -->
+    <div v-if="customImageTextBlock_himmiBottleContent">
+      <CustomImageTextBlockReverse :data="customImageTextBlock_himmiBottleContent" />
+    </div>
+
+    <!-- Shop: Bomb Bundles -->
+    <div v-if="products97.length" class="custom-product-section py-16 xs:py-16 md:py-32 xs:px-8 bg-black">
+      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-6">
+        <ProductCard v-for="(product, index) in products97" :key="index" :product="product" />
+      </div>
+    </div>
+
+    <!-- Spliti text + image -->
     <div v-if="customImageTextBlock_splitiBottleContent">
-      <CustomImageTextBlockReverse :data="customImageTextBlock_splitiBottleContent" />
+      <CustomImageTextBlock :data="customImageTextBlock_splitiBottleContent" />
     </div>
 
-    <!-- Image text section -->
+    <!-- Krauti text + image -->
     <div v-if="customImageTextBlock_krautiBottleContent">
-      <CustomImageTextBlock :data="customImageTextBlock_krautiBottleContent" />
+      <CustomImageTextBlockReverse :data="customImageTextBlock_krautiBottleContent" />
     </div>
 
-    <!-- Image text section -->
+    <!-- Korn text + image -->
     <div v-if="customImageTextBlock_kornBottleContent">
-      <CustomImageTextBlockReverse :data="customImageTextBlock_kornBottleContent" />
+      <CustomImageTextBlock :data="customImageTextBlock_kornBottleContent" />
     </div>
 
-    <!-- Campaign section 3 -->
-    <div v-if="bannerCampaignThree"><CustomHero :banner="bannerCampaignThree" /></div>
-
-    <!-- Products Section -->
+    <!-- Shop: Bundles 5+1 -->
     <div v-if="products41.length" class="custom-product-section py-16 xs:py-16 md:py-32 xs:px-8 bg-black">
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-6">
         <ProductCard v-for="(product, index) in products41" :key="index" :product="product" />
@@ -161,11 +159,6 @@ import { useCustomBannerCampaign } from '../composables/useCustomBannerCampaign/
 import ProductCard from '~/components/ui/ProductCard/ProductCard.vue';
 
 const bannerCampaignOne = useCustomBannerCampaign('campaignOne');
-const bannerCampaignTwo = useCustomBannerCampaign('campaignTwo');
-const bannerCampaignThree = useCustomBannerCampaign('campaignThree');
-const bannerCampaignCorni = useCustomBannerCampaign('campaignCorni');
-// Avoid showing the Corni banner twice when it is the current hero banner.
-const showCorniBanner = bannerCampaignOne?.image.desktop !== bannerCampaignCorni?.image.desktop;
 
 // Fetch products from category 40
 // const { fetchProducts, data: productsData, loading: productsLoading } = useProducts('homepage-products');
@@ -183,10 +176,15 @@ const { fetchProducts: fetch83, data: data83 } = useProducts('products-83');
 await fetch83({ categoryId: '83' });
 const products83 = computed(() => data83.value?.products?.slice(0, 4) || []);
 
+// Fetch products from category 97 (Bomb Bundles)
+const { fetchProducts: fetch97, data: data97 } = useProducts('products-97');
+await fetch97({ categoryId: '97' });
+const products97 = computed(() => data97.value?.products?.slice(0, 4) || []);
+
 // Fetch products from category 41
 const { fetchProducts: fetch41, data: data41 } = useProducts('products-41');
 await fetch41({ categoryId: '41' });
-const products41 = computed(() => data41.value?.products || []);
+const products41 = computed(() => data41.value?.products?.slice(0, 4) || []);
 
 // Get custom content
 const {
